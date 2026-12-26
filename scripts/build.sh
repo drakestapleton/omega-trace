@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Pure seeded OM-2 build script for omega-trace (zero C, zero gcc, zero libc).
 set -eu
 

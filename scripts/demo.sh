@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # 1-command runnable demo, positive verification & mandatory negative-control suite for omega-trace v1.0.
 set -eu
 

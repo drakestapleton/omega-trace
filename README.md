@@ -116,4 +116,4 @@ shasum -a 256 -c docs/evidence/SHA256SUMS.txt
 
 - **Canonical Forge (Interplane):** `https://interplane.io/drakestapleton/omega-trace.git`
 - **Public Mirror (GitHub):** `https://github.com/drakestapleton/omega-trace`
-- **License:** `Apache-2.0 WITH LLVM-exception` — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+- **License:** [MIT License](LICENSE) for first-party software and bundled documentation — see [`NOTICE`](NOTICE).
