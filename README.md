@@ -29,11 +29,11 @@ Think of traditional distributed tracing like trying to reconstruct a multi-car 
 
 - **macOS (Apple Silicon) via Homebrew:**
   ```sh
-  brew tap drakestapleton/omega https://interplane.io/drakestapleton/homebrew-omega.git
+  brew tap drakestapleton/omega https://github.com/drakestapleton/omega-compiler.git
   brew install drakestapleton/omega/omc
   ```
 - **Linux AArch64 (Ubuntu/Debian/DGX Spark/Raspberry Pi 5):**
-  Build `seed/out/omc` directly from [`omega-mv`](https://interplane.io/drakestapleton/omega-mv) (`sh seed/omega-from-seed.sh`), or set `OMC=/path/to/omc`.
+  Build `seed/out/omc` directly from [`omega-mv`](https://github.com/drakestapleton/omega-mv) (`sh seed/omega-from-seed.sh`), or set `OMC=/path/to/omc`.
 - **Windows 10/11:** Run Linux `omc` inside **WSL 2** (no native `.exe` is claimed).
 
 ### 2. Build and run the 1-command demo & negative-control gate
@@ -114,6 +114,6 @@ shasum -a 256 -c docs/evidence/SHA256SUMS.txt
 
 ## Repositories & License
 
-- **Canonical Forge (Interplane):** `https://interplane.io/drakestapleton/omega-trace.git`
+- **Source:** `https://github.com/drakestapleton/omega-trace.git`
 - **Public Mirror (GitHub):** `https://github.com/drakestapleton/omega-trace`
 - **License:** [MIT License](LICENSE) for first-party software and bundled documentation — see [`NOTICE`](NOTICE).
